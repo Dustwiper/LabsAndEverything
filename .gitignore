@@ -1,0 +1,19 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.out
+
+# Go build/test cache
+/bin/
+/dist/
+/vendor/
+*.test
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
